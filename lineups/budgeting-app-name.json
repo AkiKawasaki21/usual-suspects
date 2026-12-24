@@ -1,0 +1,18 @@
+{
+  "id": "budgeting-app-name",
+  "brief": "Name a new personal budgeting app.",
+  "kind": "name",
+  "model": "Claude Haiku (via Claude Code subagents)",
+  "runner": "by hand",
+  "date": "2026-12-24",
+  "samples": [
+    "Ledgerly",
+    "Ledgerlight",
+    "Ledgerly",
+    "Ledgerly",
+    "Penny Harbor",
+    "Penny Pilot",
+    "Ledgerlight",
+    "Penny Harbor"
+  ]
+}

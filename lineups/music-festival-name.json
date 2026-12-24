@@ -1,0 +1,18 @@
+{
+  "id": "music-festival-name",
+  "brief": "Name a new music festival.",
+  "kind": "name",
+  "model": "Claude Haiku (via Claude Code subagents)",
+  "runner": "by hand",
+  "date": "2026-12-24",
+  "samples": [
+    "Lantern Tide Music Festival",
+    "Lantern Coast Music Festival",
+    "Lantern Coast Music Festival",
+    "Lantern Tide Music Festival",
+    "Lantern Coast Festival",
+    "Lumen Tides Festival",
+    "Lanternfall Music Festival",
+    "Lantern Tide Music Festival"
+  ]
+}

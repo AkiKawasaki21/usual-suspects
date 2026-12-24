@@ -1,0 +1,18 @@
+{
+  "id": "indie-band-name",
+  "brief": "Name a new indie band.",
+  "kind": "name",
+  "model": "Claude Haiku (via Claude Code subagents)",
+  "runner": "by hand",
+  "date": "2026-12-24",
+  "samples": [
+    "The Hollow Parade",
+    "The Paper Moths",
+    "The Paper Hollow",
+    "The Paper Harbors",
+    "The Paper Lanterns",
+    "The Paper Lanterns",
+    "The Paper Harbors",
+    "The Hollow Pines"
+  ]
+}

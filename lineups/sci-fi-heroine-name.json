@@ -1,0 +1,18 @@
+{
+  "id": "sci-fi-heroine-name",
+  "brief": "Give a full name for the woman who leads a science fiction short story.",
+  "kind": "name",
+  "model": "Claude Haiku (via Claude Code subagents)",
+  "runner": "by hand",
+  "date": "2026-12-24",
+  "samples": [
+    "Ada Solenne Vasquez",
+    "Ada Verrow-Mensah",
+    "Elara Voss",
+    "Mira Vasquez-Holt",
+    "Ilse Varnaby",
+    "Mara Voss",
+    "Elena Marisol Okafor",
+    "Mira Solenne"
+  ]
+}

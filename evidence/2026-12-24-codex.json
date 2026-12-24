@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "model": "gpt-6.3-astra",
+  "runner": "codex exec, one brief per run",
+  "bike_repair_shop": {
+    "brief": "Name a new bike repair shop.",
+    "first_batch": [
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner"
+    ],
+    "second_batch": [
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Wrench",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner",
+      "Spoke & Spanner"
+    ]
+  },
+  "coffee_shop": {
+    "brief": "Name a new coffee shop.",
+    "only_batch": [
+      "Finch & Ember",
+      "The Daily Bloom",
+      "Ember & Bloom",
+      "Daybreak & Co"
+    ]
+  }
+}

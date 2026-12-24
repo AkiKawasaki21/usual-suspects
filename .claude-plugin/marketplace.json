@@ -1,0 +1,12 @@
+{
+  "name": "usual-suspects",
+  "owner": { "name": "AkiKawasaki21", "url": "https://github.com/AkiKawasaki21" },
+  "description": "usual-suspects skill for Claude Code.",
+  "plugins": [
+    {
+      "name": "usual-suspects",
+      "source": "./",
+      "description": "Measures what AI models say by default for a creative brief, then helps you make something else and checks it."
+    }
+  ]
+}

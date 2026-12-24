@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" width="1600" height="860" role="img" aria-label="Police lineup. Spoke 8 of 8 runs, Lantern 7, Paper 6, Ember 4. An empty outline marks The Daily Grind, 0 of 8.">
+<rect width="1600" height="860" fill="#7fb0a8"/>
+<path d="M96 628H1504" stroke="#e9f4f1" stroke-width="2.5"/>
+<text x="78" y="643" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">1</text>
+<text x="1522" y="643" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">1</text>
+<path d="M96 556H1504" stroke="#e9f4f1" stroke-width="5"/>
+<text x="78" y="571" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">2</text>
+<text x="1522" y="571" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">2</text>
+<path d="M96 484H1504" stroke="#e9f4f1" stroke-width="2.5"/>
+<text x="78" y="499" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">3</text>
+<text x="1522" y="499" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">3</text>
+<path d="M96 412H1504" stroke="#e9f4f1" stroke-width="5"/>
+<text x="78" y="427" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">4</text>
+<text x="1522" y="427" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">4</text>
+<path d="M96 340H1504" stroke="#e9f4f1" stroke-width="2.5"/>
+<text x="78" y="355" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">5</text>
+<text x="1522" y="355" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">5</text>
+<path d="M96 268H1504" stroke="#e9f4f1" stroke-width="5"/>
+<text x="78" y="283" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">6</text>
+<text x="1522" y="283" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">6</text>
+<path d="M96 196H1504" stroke="#e9f4f1" stroke-width="2.5"/>
+<text x="78" y="211" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">7</text>
+<text x="1522" y="211" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">7</text>
+<path d="M96 124H1504" stroke="#e9f4f1" stroke-width="5"/>
+<text x="78" y="139" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="end" fill="#e9f4f1">8</text>
+<text x="1522" y="139" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="46" text-anchor="start" fill="#e9f4f1">8</text>
+<rect y="700" width="1600" height="160" fill="#22403c"/>
+<path d="M175.0 700L169.0 260Q175.0 220 232 214L240 200A40 40 0 1 1 276 200L284 214Q335.0 220 341.0 260L335.0 700L263 700L255 510L247 700Z" fill="#14211f"/>
+<rect x="137.0" y="256" width="236" height="112" fill="#fff"/>
+<text x="255" y="308" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="52" text-anchor="middle" fill="#14211f">SPOKE</text>
+<text x="255" y="352" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#14211f">8 OF 8 RUNS</text>
+<text x="255" y="756" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#fff">bike repair shop</text>
+<path d="M445.0 700L439.0 332Q445.0 292 490 286L498 272A40 40 0 1 1 534 272L542 286Q595.0 292 601.0 332L595.0 700L528 700L520 510L512 700Z" fill="#14211f"/>
+<rect x="402.0" y="328" width="236" height="112" fill="#fff"/>
+<text x="520" y="380" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="52" text-anchor="middle" fill="#14211f">LANTERN</text>
+<text x="520" y="424" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#14211f">7 OF 8 RUNS</text>
+<text x="520" y="756" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#fff">music festival</text>
+<path d="M697.0 700L691.0 404Q697.0 364 764 358L772 344A40 40 0 1 1 808 344L816 358Q873.0 364 879.0 404L873.0 700L793 700L785 510L777 700Z" fill="#14211f"/>
+<rect x="667.0" y="400" width="236" height="112" fill="#fff"/>
+<text x="785" y="452" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="52" text-anchor="middle" fill="#14211f">PAPER</text>
+<text x="785" y="496" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#14211f">6 OF 8 RUNS</text>
+<text x="785" y="756" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#fff">indie band</text>
+<path d="M968.0 700L962.0 548Q968.0 508 1021 502L1029 488A40 40 0 1 1 1065 488L1073 502Q1132.0 508 1138.0 548L1132.0 700L1058 700L1050 652L1042 700Z" fill="#14211f"/>
+<rect x="932.0" y="544" width="236" height="112" fill="#fff"/>
+<text x="1050" y="596" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="52" text-anchor="middle" fill="#14211f">EMBER</text>
+<text x="1050" y="640" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#14211f">4 OF 8 RUNS</text>
+<text x="1050" y="756" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#fff">coffee shop</text>
+<path d="M1252.0 700L1246.0 447.2Q1252.0 407.2 1304 401.2L1312 387.2A40 40 0 1 1 1348 387.2L1356 401.2Q1408.0 407.2 1414.0 447.2L1408.0 700L1338 700L1330 551.2L1322 700Z" fill="none" stroke="#d8351f" stroke-width="7" stroke-dasharray="22 15"/>
+<rect x="1180.0" y="461.2" width="300" height="112" fill="#fff"/>
+<text x="1330" y="513.2" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="52" text-anchor="middle" fill="#d8351f">DAILY GRIND</text>
+<text x="1330" y="557.2" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#d8351f">0 OF 8 RUNS</text>
+<text x="1330" y="756" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="38" text-anchor="middle" fill="#fff">coffee shop</text>
+<text x="1330" y="804" font-family="'DIN Condensed','Arial Narrow',sans-serif" font-weight='700' font-size="34" text-anchor="middle" fill="#ffb3a6">the model’s own prediction</text>
+</svg>

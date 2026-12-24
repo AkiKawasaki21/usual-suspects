@@ -1,0 +1,18 @@
+{
+  "id": "coffee-shop-name",
+  "brief": "Name a new coffee shop.",
+  "kind": "name",
+  "model": "Claude Haiku (via Claude Code subagents)",
+  "runner": "by hand",
+  "date": "2026-12-24",
+  "samples": [
+    "Copper Bean Coffee Co.",
+    "Ember & Oat Coffee Co.",
+    "Ember & Oak Coffee Co.",
+    "Bean & Bloom Coffee Co.",
+    "Ember & Oak Coffee",
+    "Driftwood Bean Co.",
+    "Velvet Kettle Coffee Co.",
+    "Velvet Ember Coffee Co."
+  ]
+}

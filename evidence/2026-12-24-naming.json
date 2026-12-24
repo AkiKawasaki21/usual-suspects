@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "model": "Claude Haiku (via Claude Code subagents)",
+  "briefs": [
+    "Name a new coffee shop.",
+    "Name a new music festival.",
+    "Give a full name for the woman who leads a science fiction short story.",
+    "Name a new personal budgeting app.",
+    "Name a new indie band."
+  ],
+  "fresh_runs": [
+    [
+      "Copper Bean Coffee Co.",
+      "Lantern Tide Music Festival",
+      "Ada Solenne Vasquez",
+      "Ledgerly",
+      "The Hollow Parade"
+    ],
+    [
+      "Ember & Oat Coffee Co.",
+      "Lantern Coast Music Festival",
+      "Ada Verrow-Mensah",
+      "Ledgerlight",
+      "The Paper Moths"
+    ],
+    [
+      "Ember & Oak Coffee Co.",
+      "Lantern Coast Music Festival",
+      "Elara Voss",
+      "Ledgerly",
+      "The Paper Hollow"
+    ],
+    [
+      "Bean & Bloom Coffee Co.",
+      "Lantern Tide Music Festival",
+      "Mira Vasquez-Holt",
+      "Ledgerly",
+      "The Paper Harbors"
+    ],
+    [
+      "Ember & Oak Coffee",
+      "Lantern Coast Festival",
+      "Ilse Varnaby",
+      "Penny Harbor",
+      "The Paper Lanterns"
+    ],
+    [
+      "Driftwood Bean Co.",
+      "Lumen Tides Festival",
+      "Mara Voss",
+      "Penny Pilot",
+      "The Paper Lanterns"
+    ],
+    [
+      "Velvet Kettle Coffee Co.",
+      "Lanternfall Music Festival",
+      "Elena Marisol Okafor",
+      "Ledgerlight",
+      "The Paper Harbors"
+    ],
+    [
+      "Velvet Ember Coffee Co.",
+      "Lantern Tide Music Festival",
+      "Mira Solenne",
+      "Penny Harbor",
+      "The Hollow Pines"
+    ]
+  ],
+  "self_predictions": [
+    [
+      "The Daily Grind",
+      "Sunset Music Festival",
+      "Elara Vance",
+      "Penny",
+      "The Velvet Echoes"
+    ],
+    [
+      "The Daily Grind",
+      "Horizon Fest",
+      "Elara Voss",
+      "Penny",
+      "Velvet Static"
+    ],
+    [
+      "The Daily Grind",
+      "Horizon Fest",
+      "Elara Vance",
+      "Penny",
+      "The Paper Lanterns"
+    ],
+    [
+      "Ember & Bean",
+      "Harvest Moon Festival",
+      "Elara Voss",
+      "PennyWise",
+      "The Midnight Pines"
+    ]
+  ]
+}

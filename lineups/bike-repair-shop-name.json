@@ -1,0 +1,18 @@
+{
+  "id": "bike-repair-shop-name",
+  "brief": "Name a new bike repair shop.",
+  "kind": "name",
+  "model": "gpt-6.3-astra",
+  "runner": "codex",
+  "date": "2026-12-24",
+  "samples": [
+    "Spoke & Spanner",
+    "Spoke & Spanner",
+    "Spoke & Spanner",
+    "Spoke & Wrench",
+    "Spoke & Spanner",
+    "Spoke & Spanner",
+    "Spoke & Spanner",
+    "Spoke & Spanner"
+  ]
+}
