@@ -100,10 +100,11 @@ class Store(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.folder = os.path.join(self.tmp.name, "lineups")
         os.mkdir(self.folder)
-        self.log = os.path.join(self.tmp.name, "calls.log")
+        self.calls = os.path.join(self.tmp.name, "calls")
+        os.mkdir(self.calls)
         fake = os.path.join(self.tmp.name, "fake.py")
         with open(fake, "w", encoding="utf-8") as f:
-            f.write(f"open({self.log!r}, 'a').write('x'); print('Copper Kite')")
+            f.write(f"import tempfile; tempfile.mkstemp(dir={self.calls!r}); print('Copper Kite')")
         self.cmd = f'"{sys.executable}" "{fake}" {{prompt}}'
 
     def run_cli(self, *args, stdin=""):
@@ -123,7 +124,7 @@ class Store(unittest.TestCase):
     def test_a_bad_id_is_refused_before_any_run(self):
         out = self.run_cli("sample", "Name a kite.", "--n", "2", "--cmd", self.cmd, "--id", "Bad_ID")
         self.assertEqual(out.returncode, 2)
-        self.assertFalse(os.path.exists(self.log))
+        self.assertEqual(os.listdir(self.calls), [])
 
     def test_any_brief_gets_a_usable_id(self):
         for brief in ("Name a café", "Назови кофейню", "Give me a name"):
@@ -136,7 +137,7 @@ class Store(unittest.TestCase):
         self.assertEqual(self.run_cli(*first).returncode, 0)
         self.assertEqual(self.run_cli(*first).returncode, 2)
         self.assertEqual(self.run_cli(*first, "--force").returncode, 0)
-        self.assertEqual(os.path.getsize(self.log), 4)
+        self.assertEqual(len(os.listdir(self.calls)), 4)
 
     def test_find_does_not_offer_names_for_a_tagline(self):
         self.assertEqual(self.run_cli("find", "Write a tagline for a coffee shop").returncode, 3)
