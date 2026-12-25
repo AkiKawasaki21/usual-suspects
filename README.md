@@ -21,6 +21,8 @@ It works on looks too. These are four fresh runs of "Design a poster for a music
 
 ![Four nearly identical posters: a striped orange sun over purple waves, small birds, pink and cream lettering. Three are called Afterglow.](images/four-posters.png)
 
+Try it in the browser: [name something and see if a model got there first](https://aleksav.tech/papers/usual-suspects).
+
 These are small tests. The [evidence page](evidence/README.md) has every raw answer and says what they don't show.
 
 ## Install
@@ -86,4 +88,4 @@ The idea of steering a model off its first pick comes from [antialgorithm](https
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Made by [Aleksa Vujosevic](https://aleksav.tech).
